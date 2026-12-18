@@ -73,7 +73,7 @@ project.bep
 Clone the repo, install dependencies, and run all examples:
 
 ```bash
-git clone https://github.com/HoyosJuan/dotbep.git
+git clone https://github.com/dot-bep/core.git
 npm install
 npm run example
 ```
